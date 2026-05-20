@@ -1,0 +1,11 @@
+id,message,label,sender,word_count,has_link,capital_ratio,spam_score
+1,WIN money NOW!!! Click http://spam.com,spam,PromoCorp,12,yes,0.75,90
+2,"Hey, are we still meeting tomorrow?",ham,John,7,no,0.02,5
+3,FREE entry in 2 a wkly comp to win FA Cup final tkts,spam,Unknown,14,yes,0.6,85
+4,Call me when you can,ham,Mary,5,no,0.01,3
+5,URGENT! Your account has been compromised,spam,BankSupport,6,yes,0.55,88
+6,See you at 6pm,ham,,4,no,0.0,2
+7,Congratulations!!! You've won,spam,LottoSys,3,yes,0.8,92
+8,Ok,ham,Sam,1,no,0.0,1
+9,Limited time offer!!!,spam,PromoCorp,,yes,0.7,89
+10,I'll send the files later,ham,John,6,no,0.01,4

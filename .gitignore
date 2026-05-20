@@ -1,0 +1,8 @@
+# Ignore virtual environments
+newvenv/
+newvenv
+
+# Ignore data folders and compiled extensions
+movierec/*.csv
+*.dll
+*.pyd
